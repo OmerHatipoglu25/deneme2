@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PaylaşAbone | Satın Al</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#111827;
+    --primary:#6366f1;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Inter;
+}
+
+/* GERİ DÖN */
+.back{
+    max-width:480px;
+    margin:40px auto 0;
+}
+.back a{
+    display:inline-block;
+    color:var(--muted);
+    font-weight:600;
+}
+.back a:hover{color:white}
+
+/* FORM */
+.container{
+    max-width:480px;
+    margin:20px auto 80px;
+    background:var(--card);
+    padding:32px;
+    border-radius:20px;
+}
+h2{text-align:center;margin-bottom:24px}
+label{display:block;margin-top:16px;color:var(--muted)}
+input{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    background:#020617;
+    border:none;
+    border-radius:10px;
+    color:white;
+}
+button{
+    width:100%;
+    margin-top:24px;
+    padding:14px;
+    background:var(--primary);
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    color:white;
+    cursor:pointer;
+}
+button:hover{opacity:.9}
+</style>
+</head>
+
+<body>
+
+<div class="back">
+    <a href="abonelikler.html">← Aboneliklere Geri Dön</a>
+</div>
+
+<div class="container">
+    <h2 id="urunBaslik">Abonelik Satın Al</h2>
+
+    <label>Ad Soyad</label>
+    <input type="text" placeholder="Adınız Soyadınız">
+
+    <label>E-posta</label>
+    <input type="email" placeholder="mail@example.com">
+
+    <label>Ödeme Yöntemi</label>
+    <input type="text" placeholder="Kredi Kartı / Havale">
+
+    <button>Satın Almayı Tamamla</button>
+</div>
+
+<script>
+const urunler = {
+    netflix: "Netflix Premium",
+    spotify: "Spotify Aile",
+    disney: "Disney+"
+};
+
+const params = new URLSearchParams(window.location.search);
+const urun = params.get("urun");
+
+document.getElementById("urunBaslik").innerText =
+    (urunler[urun] || "Abonelik") + " Satın Al";
+</script>
+
+</body>
+</html>

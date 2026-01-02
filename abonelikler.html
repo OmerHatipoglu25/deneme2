@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AbonePay | Abonelikler</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#111827;
+    --primary:#6366f1;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter;}
+body{background:var(--bg);color:var(--text);}
+a{text-decoration:none;color:inherit}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:24px 80px;
+    border-bottom:1px solid #1f2933;
+}
+.logo{font-size:24px;font-weight:700;color:var(--primary);}
+nav a{margin-left:24px;color:var(--muted);}
+nav a:hover{color:white}
+
+/* SECTION */
+section{padding:80px;}
+h2{text-align:center;margin-bottom:48px;font-size:36px}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:32px;
+}
+.card{
+    background:var(--card);
+    padding:32px;
+    border-radius:20px;
+    text-align:center;
+    transition:.3s;
+}
+.card:hover{transform:translateY(-8px)}
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:contain;
+    margin-bottom:16px;
+}
+.card h4{margin-bottom:8px}
+.card p{color:var(--muted);margin-bottom:8px}
+.card strong{display:block;margin-bottom:16px;font-size:18px}
+
+/* BUTTON */
+.btn{
+    display:block;
+    background:var(--primary);
+    padding:12px;
+    border-radius:12px;
+    font-weight:600;
+}
+.btn:hover{opacity:.9}
+
+/* FOOTER */
+footer{
+    padding:32px 80px;
+    border-top:1px solid #1f2933;
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+}
+
+@media(max-width:900px){
+    header,section,footer{padding:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AbonePay</div>
+    <nav>
+        <a href="anasayfa.html">Anasayfa</a>
+        <a href="abonelikler.html">Abonelikler</a>
+        <a href="nasil.html">Nasıl Çalışır?</a>
+        <a href="mesajlar.html">Mesajlar</a>
+        <a href="giris.html">Giriş Yap</a>
+    </nav>
+</header>
+
+<section>
+<h2>Abonelikler</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <img src="img/netflix.png">
+        <h4>Netflix Premium</h4>
+        <p>4 Kişilik • Ultra HD</p>
+        <strong>59₺ / Ay</strong>
+        <a href="satin-al.html?urun=netflix" class="btn">Satın Al</a>
+    </div>
+
+    <div class="card">
+        <img src="img/spotify.png">
+        <h4>Spotify Aile</h4>
+        <p>6 Kişilik • Reklamsız</p>
+        <strong>19₺ / Ay</strong>
+        <a href="satin-al.html?urun=spotify" class="btn">Satın Al</a>
+    </div>
+
+    <div class="card">
+        <img src="img/disney.png">
+        <h4>Disney+</h4>
+        <p>4 Kişilik • Full HD</p>
+        <strong>49₺ / Ay</strong>
+        <a href="satin-al.html?urun=disney" class="btn">Satın Al</a>
+    </div>
+
+<div class="card">
+    <img src="img/hbo.png">
+    <h4>HBO Max</h4>
+    <p>4 Kişilik • Aylık</p>
+    <strong>49₺ / Ay</strong>
+    <a href="satin-al.html?urun=hbo" class="btn">Satın Al</a>
+
+</div>
+
+<div class="card">
+  <img src="img/youtube.png">
+    <h4>YouTube Premium</h4>
+    <p>Aile Planı • Aylık</p>
+    <strong>19₺ / Ay</strong>
+<a href="satin-al.html?urun=youtube" class="btn">Satın Al</a>
+</div>
+
+<div class="card">
+<img src="img/amazon.png">
+    <h4>Amazon Prime Video</h4>
+    <p>Prime Üyelik • Aylık</p>
+    <strong>39₺ / Ay</strong>
+<a href="satin-al.html?urun=amazon" class="btn">Satın Al</a>
+
+</div>
+<div class="card">
+<img src="img/gain.png">
+    <h4>GAIN</h4>
+    <p>Premium • Aylık</p>
+    <strong>24₺ / Ay</strong>
+<a href="satin-al.html?urun=gain" class="btn">Satın Al</a>
+</div>
+
+<div class="card">
+<img src="img/exxen.png">
+    <h4>EXXEN</h4>
+    <p>Reklamsız • Aylık</p>
+    <strong>29₺ / Ay</strong>
+<a href="satin-al.html?urun=exxen" class="btn">Satın Al</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+    <p>© 2025 <span style="color:#6366f1">AbonePay</span></p>
+    <p>KVKK • Gizlilik • İletişim</p>
+</footer>
+
+</body>
+</html>

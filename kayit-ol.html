@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AbonePay | Kayıt Ol</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#111827;
+    --primary:#6366f1;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Inter;
+}
+
+/* GERİ */
+.back{
+    max-width:420px;
+    margin:40px auto 0;
+}
+.back a{color:var(--muted);font-weight:600}
+.back a:hover{color:white}
+
+/* FORM */
+.container{
+    max-width:420px;
+    margin:20px auto 80px;
+    background:var(--card);
+    padding:32px;
+    border-radius:20px;
+}
+h2{text-align:center;margin-bottom:24px}
+
+label{
+    display:block;
+    margin-top:16px;
+    color:var(--muted);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    border-radius:10px;
+    border:none;
+    background:#020617;
+    color:white;
+}
+
+button{
+    width:100%;
+    margin-top:24px;
+    padding:14px;
+    background:var(--primary);
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    color:white;
+    cursor:pointer;
+}
+button:hover{opacity:.9}
+
+.info{
+    margin-top:16px;
+    text-align:center;
+    color:var(--muted);
+    font-size:14px;
+}
+.info a{color:var(--primary)}
+</style>
+</head>
+
+<body>
+
+<div class="back">
+    <a href="nasil.html">← Geri Dön</a>
+</div>
+
+<div class="container">
+    <h2>Kayıt Ol</h2>
+
+    <label>Ad Soyad</label>
+    <input type="text" placeholder="Adınız Soyadınız">
+
+    <label>E-posta</label>
+    <input type="email" placeholder="mail@example.com">
+
+    <label>Şifre</label>
+    <input type="password" placeholder="••••••••">
+
+    <label>Şifre Tekrar</label>
+    <input type="password" placeholder="••••••••">
+
+    <button>Kayıt Ol</button>
+
+    <div class="info">
+        Zaten hesabın var mı?
+        <a href="giris.html">Giriş Yap</a>
+    </div>
+</div>
+
+</body>
+</html>

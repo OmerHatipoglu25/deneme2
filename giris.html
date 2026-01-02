@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AbonePay | Giriş Yap</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#111827;
+    --primary:#6366f1;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter}
+body{
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* HEADER */
+header{
+    padding:24px 80px;
+    border-bottom:1px solid #1f2933;
+}
+header a{
+    color:var(--muted);
+    text-decoration:none;
+    font-weight:500;
+}
+header a:hover{color:var(--text)}
+
+/* LOGIN */
+.login-wrapper{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+.login-card{
+    background:linear-gradient(145deg,#1f2937,#020617);
+    padding:48px;
+    border-radius:20px;
+    width:100%;
+    max-width:420px;
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+.login-card h2{
+    text-align:center;
+    margin-bottom:8px;
+}
+.login-card p{
+    text-align:center;
+    color:var(--muted);
+    margin-bottom:32px;
+    font-size:14px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+.input-group input{
+    width:100%;
+    padding:14px 16px;
+    border-radius:12px;
+    border:1px solid #1f2933;
+    background:#020617;
+    color:white;
+    font-size:14px;
+}
+.input-group input:focus{
+    outline:none;
+    border-color:var(--primary);
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:var(--primary);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+button:hover{opacity:.9}
+
+.extra{
+    margin-top:24px;
+    text-align:center;
+    font-size:14px;
+    color:var(--muted);
+}
+.extra a{
+    color:var(--primary);
+    text-decoration:none;
+}
+.extra a:hover{text-decoration:underline}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:24px;
+    border-top:1px solid #1f2933;
+    color:var(--muted);
+    font-size:14px;
+}
+
+@media(max-width:600px){
+    header{padding:24px}
+    .login-card{padding:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="anasayfa.html">← Anasayfa</a>
+</header>
+
+<div class="login-wrapper">
+    <div class="login-card">
+        <h2>Giriş Yap</h2>
+        <p>AbonePay hesabına giriş yap</p>
+
+        <div class="input-group">
+            <input type="email" placeholder="E-posta">
+        </div>
+
+        <div class="input-group">
+            <input type="password" placeholder="Şifre">
+        </div>
+
+        <button>Giriş Yap</button>
+
+        <div class="extra">
+            Hesabın yok mu? <a href="kayit-ol.html">Kayıt Ol</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 AbonePay
+</footer>
+
+</body>
+</html>

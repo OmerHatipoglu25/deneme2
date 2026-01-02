@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AbonePay | Mesajlar</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --panel:#111827;
+    --primary:#6366f1;
+    --bubble:#1f2937;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter}
+body{background:var(--bg);color:var(--text)}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:24px 80px;
+    border-bottom:1px solid #1f2933;
+}
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:var(--primary);
+}
+nav a{
+    margin-left:24px;
+    font-weight:500;
+    color:var(--muted);
+    text-decoration:none;
+}
+nav a:hover{color:var(--text)}
+
+/* CHAT LAYOUT */
+.container{
+    display:grid;
+    grid-template-columns:280px 1fr;
+    height:calc(100vh - 97px);
+}
+
+/* SIDEBAR */
+.sidebar{
+    background:#020617;
+    border-right:1px solid #1f2933;
+    padding:16px;
+}
+.sidebar h3{margin-bottom:12px}
+.search{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    background:var(--panel);
+    color:white;
+    margin-bottom:16px;
+}
+.user{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+.user:hover,.user.active{background:var(--panel)}
+.avatar{
+    width:40px;height:40px;
+    border-radius:50%;
+    background:var(--primary);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+}
+
+/* CHAT */
+.chat{
+    display:flex;
+    flex-direction:column;
+}
+.chat-header{
+    padding:16px 24px;
+    border-bottom:1px solid #1f2933;
+    background:#020617;
+}
+.chat-body{
+    flex:1;
+    padding:24px;
+    display:flex;
+    flex-direction:column;
+}
+.msg{
+    max-width:65%;
+    padding:12px 16px;
+    border-radius:14px;
+    background:var(--bubble);
+    font-size:14px;
+}
+.chat-input{
+    display:flex;
+    gap:12px;
+    padding:16px;
+    border-top:1px solid #1f2933;
+    background:#020617;
+}
+.chat-input input{
+    flex:1;
+    padding:12px 16px;
+    border-radius:12px;
+    border:none;
+    background:var(--panel);
+    color:white;
+}
+.chat-input button{
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+    background:var(--primary);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+.chat-input button:hover{opacity:.9}
+
+@media(max-width:900px){
+    header{padding:24px}
+    .container{grid-template-columns:1fr}
+    .sidebar{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ÜST MENÜ -->
+<header>
+    <div class="logo">AbonePay</div>
+    <nav>
+        <a href="anasayfa.html">Anasayfa</a>
+        <a href="abonelikler.html">Abonelikler</a>
+        <a href="nasil.html">Nasıl Çalışır?</a>
+        <a href="mesajlar.html">Mesajlar</a>
+        <a href="giris.html">Giriş Yap</a>
+    </nav>
+</header>
+
+<!-- MESAJLAR -->
+<div class="container">
+
+    <div class="sidebar">
+        <h3>Mesajlar</h3>
+        <input class="search" placeholder="Ara...">
+
+        <div class="user active">
+            <div class="avatar">A</div>
+            <span>Ahmet Yılmaz</span>
+        </div>
+        <div class="user">
+            <div class="avatar">D</div>
+            <span>Deniz Yılmaz</span>
+        </div>
+        <div class="user">
+            <div class="avatar">C</div>
+            <span>Can Yılmaz</span>
+        </div>
+    </div>
+
+    <div class="chat">
+        <div class="chat-header">
+            <h3>Ahmet Yılmaz</h3>
+        </div>
+
+        <div class="chat-body">
+            <div class="msg">
+                Merhaba ödeme onayı alabilir miyim?
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input placeholder="Mesaj yaz...">
+            <button>Gönder</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

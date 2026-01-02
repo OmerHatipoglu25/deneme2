@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AbonePay | Abonelik Paylaşım Platformu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg:#0f172a;          /* koyu lacivert */
+            --card:#111827;        /* kart arka plan */
+            --primary:#6366f1;     /* mor */
+            --secondary:#22c55e;   /* yeşil */
+            --text:#e5e7eb;        /* açık gri */
+            --muted:#9ca3af;
+        }
+        *{box-sizing:border-box; margin:0; padding:0; font-family:'Inter',sans-serif;}
+        body{background:var(--bg); color:var(--text);}
+        a{text-decoration:none; color:inherit;}
+
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:24px 80px;
+            border-bottom:1px solid #1f2933;
+        }
+        .logo{font-size:24px; font-weight:700; color:var(--primary);}        
+        nav a{margin-left:24px; font-weight:500; color:var(--muted);}        
+        nav a:hover{color:var(--text);}        
+
+        .hero{
+            padding:80px;
+            display:grid;
+            grid-template-columns:1.2fr 1fr;
+            gap:60px;
+            align-items:center;
+        }
+        .hero h1{font-size:48px; line-height:1.2; margin-bottom:20px;}
+        .hero p{color:var(--muted); font-size:18px; margin-bottom:32px;}
+        .hero button{
+            background:var(--primary);
+            border:none;
+            padding:14px 32px;
+            border-radius:12px;
+            font-size:16px;
+            font-weight:600;
+            color:white;
+            cursor:pointer;
+        }
+        .hero button:hover{opacity:0.9;}        
+
+        .hero-card{
+            background:linear-gradient(145deg,#1f2937,#020617);
+            border-radius:20px;
+            padding:40px;
+            box-shadow:0 20px 40px rgba(0,0,0,.4);
+        }
+        .hero-card h3{margin-bottom:16px;}
+        .hero-card ul{list-style:none;}
+        .hero-card li{margin-bottom:12px; color:var(--muted);}        
+
+        section{
+            padding:80px;
+        }
+        .section-title{
+            text-align:center;
+            margin-bottom:48px;
+        }
+        .section-title h2{font-size:36px; margin-bottom:12px;}        
+        .section-title p{color:var(--muted);}        
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:32px;
+        }
+        .card{
+            background:var(--card);
+            padding:32px;
+            border-radius:18px;
+            transition:.3s;
+        }
+        .card:hover{transform:translateY(-6px);}        
+        .card h4{margin-bottom:12px;}        
+        .card p{color:var(--muted);}        
+
+        footer{
+            background:#020617;
+            padding:40px 80px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            color:var(--muted);
+            border-top:1px solid #1f2933;
+        }
+        footer span{color:var(--primary); font-weight:600;}        
+
+        @media(max-width:900px){
+            header,section,.hero,footer{padding:32px;}            
+            .hero{grid-template-columns:1fr;}
+            .hero h1{font-size:36px;}        
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">AbonePay</div>
+    <nav>
+        <a href="anasayfa.html">Anasayfa</a>
+        <a href="abonelikler.html">Abonelikler</a>
+        <a href="nasil.html">Nasıl Çalışır?</a>
+	<a href="mesajlar.html">Mesajlar</a>
+        <a href="giris.html">Giriş Yap</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Aboneliklerini Paylaş,<br>Daha Az Öde</h1>
+        <p>Netflix, Spotify, Disney+ ve daha fazlası için güvenli abonelik paylaşım platformu.</p>
+        <button>Hemen Başla</button>
+    </div>
+    <div class="hero-card">
+        <h3>Popüler Platformlar</h3>
+        <ul>
+            <li>🎬 Netflix Premium</li>
+            <li>🎵 Spotify Aile</li>
+            <li>📺 Disney+</li>
+            <li>🎮 YouTube Premium</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Neden PaylaşAbone?</h2>
+        <p>Aboneliklerini güvenle paylaş, daha az öde</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h4>🔒 Güvenli Sistem</h4>
+            <p>
+                PaylaşAbone, kullanıcı doğrulama ve kontrol mekanizmaları sayesinde
+                abonelik paylaşımını güvenli hale getirir. Ödeme ve iletişim süreçleri
+                platform üzerinden yönetilir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>💸 Maksimum Tasarruf</h4>
+            <p>
+                Aile ve grup planlarının avantajlarından faydalanarak,
+                bireysel aboneliklere kıyasla %60’a varan tasarruf sağla.
+                Aynı hizmeti daha uygun fiyata kullan.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>⚡ Hızlı ve Kolay</h4>
+            <p>
+                Karmaşık işlemlerle uğraşmadan,
+                birkaç adımda aboneliğe dahil ol.
+                Ödeme sonrası anında erişim sağla ve kullanmaya başla.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>🤝 Topluluk Odaklı</h4>
+            <p>
+                Gerçek kullanıcılarla oluşturulan güvenli paylaşım ağı sayesinde
+                hem aboneliklerini paylaşabilir hem de yeni aboneliklere
+                kolayca dahil olabilirsin.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>📱 Her Yerden Erişim</h4>
+            <p>
+                Mobil, tablet veya bilgisayar fark etmeksizin
+                tüm cihazlardan platforma eriş.
+                Hesabını ve aboneliklerini tek panelden yönet.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>🛡️ Kontrol Sende</h4>
+            <p>
+                Katıldığın veya paylaştığın abonelikleri dilediğin zaman
+                yönetebilir, iptal edebilir veya yeni üyeler ekleyebilirsin.
+            </p>
+        </div>
+    
+
+<div class="card">
+    <h4>⏱️ Zaman Kazandırır</h4>
+    <p>
+        Abonelik aramak, kişi bulmak veya plan karşılaştırmakla uğraşma.
+        PaylaşAbone sayesinde tüm seçenekleri tek ekranda gör,
+        saniyeler içinde karar ver.
+    </p>
+</div>
+
+<div class="card">
+    <h4>🌍 Sürekli Güncellenen İçerik</h4>
+    <p>
+        Yeni platformlar ve abonelik seçenekleri düzenli olarak eklenir.
+        Popüler servislerin yanında yeni çıkan dijital hizmetleri de
+        erkenden keşfet.
+    </p>
+</div>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2025 <span>AbonePay</span> • Tüm hakları saklıdır</p>
+    <p>KVKK • Gizlilik • İletişim</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AbonePay | Nasıl Çalışır?</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#111827;
+    --primary:#6366f1;
+    --secondary:#22c55e;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter}
+body{background:var(--bg);color:var(--text)}
+a{text-decoration:none;color:inherit}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:24px 80px;
+    border-bottom:1px solid #1f2933;
+}
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:var(--primary);
+}
+nav a{
+    margin-left:24px;
+    font-weight:500;
+    color:var(--muted);
+}
+nav a:hover{color:white}
+
+/* SECTION */
+section{padding:80px}
+.section-title{
+    text-align:center;
+    margin-bottom:56px;
+}
+.section-title h1{
+    font-size:40px;
+    margin-bottom:12px;
+}
+.section-title p{
+    color:var(--muted);
+    font-size:18px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:32px;
+}
+.card{
+    background:var(--card);
+    padding:32px;
+    border-radius:20px;
+    text-align:center;
+    transition:.3s;
+}
+.card:hover{transform:translateY(-8px)}
+.card img{
+    width:70px;
+    margin-bottom:20px;
+}
+.card h3{
+    margin-bottom:12px;
+}
+.card p{
+    color:var(--muted);
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:var(--primary);
+    padding:12px 26px;
+    border-radius:14px;
+    font-weight:600;
+    color:white;
+}
+.btn:hover{opacity:.9}
+
+/* FOOTER */
+footer{
+    background:#020617;
+    padding:40px 80px;
+    border-top:1px solid #1f2933;
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+}
+
+@media(max-width:900px){
+    header,section,footer{padding:32px}
+    .section-title h1{font-size:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AbonePay</div>
+    <nav>
+        <a href="anasayfa.html">Anasayfa</a>
+        <a href="abonelikler.html">Abonelikler</a>
+        <a href="nasil.html">Nasıl Çalışır?</a>
+        <a href="mesajlar.html">Mesajlar</a>
+        <a href="giris.html">Giriş Yap</a>
+    </nav>
+</header>
+
+<section>
+
+    <div class="section-title">
+        <h1>Nasıl Çalışır?</h1>
+        <p>Abonelik paylaşımı sadece 4 adımda</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+                        <h3>1️⃣ Kayıt Ol</h3>
+            <p>Ücretsiz hesabını hemen oluştur.</p>
+            <a href="kayit-ol.html" class="btn">Kayıt Ol</a>
+        </div>
+
+        <div class="card">
+            
+            <h3>2️⃣ Abonelik Seç</h3>
+            <p>Paylaşıma açık aboneliği seç.</p>
+        </div>
+
+        <div class="card">
+           
+            <h3>3️⃣ Ödeme Yap</h3>
+            <p>Güvenli ve hızlı ödeme yap.</p>
+        </div>
+
+        <div class="card">
+                        <h3>4️⃣ Kullanmaya Başla</h3>
+            <p>Anında erişim sağla.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 <span style="color:#6366f1">AbonePay</span></p>
+    <p>KVKK • Gizlilik • İletişim</p>
+</footer>
+
+</body>
+</html>
